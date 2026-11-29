@@ -169,14 +169,6 @@ name {
   font-size: .72em;
 }
 
-.tagline {
-  display: block;
-  margin-top: 4px;
-  color: var(--muted);
-  font-size: 14px;
-  letter-spacing: .01em;
-}
-
 .pronounce {
   margin: 0 0 6px;
   color: var(--muted);
